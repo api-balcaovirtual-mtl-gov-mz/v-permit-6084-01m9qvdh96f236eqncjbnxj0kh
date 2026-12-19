@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; background: #eef2f6; color: #233347; font: 16px system-ui, sans-serif; }
+main { max-width: 580px; margin: 35px auto; background: #fff; border-radius: 12px; overflow: hidden; }
+header { padding: 25px; background: #243a52; color: #fff; }
+header p { margin: 0; font-size: 12px; letter-spacing: .08em; }
+h1 { margin: 8px 0 0; font-size: 25px; }
+dl { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; padding: 24px; margin: 0; }
+dt { color: #64748b; } dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #e2e8f0; padding: 20px 24px; color: #475569; font-size: 13px; }
